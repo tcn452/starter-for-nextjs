@@ -44,7 +44,7 @@
 
     /* FoodBev Brand Colors */
     --color-brand-primary: #F8C715;
-    --color-brand-accent: #695FA5;
+    --color-brand-accent: #000000;
     --color-brand-bg: #F9FAFB;
     --color-brand-text: #000000;
     --color-brand-link: #2F4858;
@@ -60,18 +60,18 @@
     --popover-foreground: #000000;
     --primary: #F8C715;
     --primary-foreground: #000000;
-    --secondary: #695FA5;
+    --secondary: #000000;
     --secondary-foreground: #FFFFFF;
     --muted: #F3F4F6;
     --muted-foreground: #6B7280;
-    --accent: #695FA5;
+    --accent: #000000;
     --accent-foreground: #FFFFFF;
     --destructive: oklch(0.577 0.245 27.325);
     --border: #E5E7EB;
     --input: #E5E7EB;
     --ring: #F8C715;
     --chart-1: #F8C715;
-    --chart-2: #695FA5;
+    --chart-2: #000000;
     --chart-3: #2F4858;
     --chart-4: #34D399;
     --chart-5: #F97316;
